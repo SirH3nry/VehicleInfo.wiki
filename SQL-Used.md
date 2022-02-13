@@ -23,3 +23,6 @@ VALUES
 ('Jeep Rubicon', 'jeep-rubicon', 'Cool looking car, expensive parts.'),
 ('Tesla Model 3', 'tesla-model3', 'Electric vehicle, still not quite affordable.')
 ```
+
+## The resulting table
+![image](https://user-images.githubusercontent.com/3649560/153776865-500dbbc5-0e88-42ab-99a4-557b667a4cde.png)
