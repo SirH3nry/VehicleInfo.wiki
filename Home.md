@@ -1,4 +1,4 @@
-## Hello, this is the vehicle information repository for a particular job interview.
+## Hello, this is the vehicle information web app proof of concept for a particular job interview.
 
 ### Notes:
 - There aren't any unit tests in the API because of my approach.
